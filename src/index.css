@@ -1,0 +1,119 @@
+/* Reset básico */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+/* HEADER / FOOTER */
+header,
+footer {
+  background: #222;
+  color: white;
+  padding: 15px;
+  text-align: center;
+}
+
+/* NAVBAR */
+nav {
+  background: #444;
+  padding: 10px;
+}
+
+nav a {
+  color: white;
+  margin-right: 15px;
+  text-decoration: none;
+}
+
+/* FORM LOGIN */
+form {
+  width: 300px;
+  margin: 40px auto;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+input,
+button {
+  padding: 10px;
+}
+
+/* CARDS */
+.card {
+  background: #f2f2f2;
+  padding: 15px;
+  margin: 10px;
+  border-radius: 8px;
+  display: inline-block;
+  width: 200px;
+}
+
+/* PRODUTOS */
+.product {
+  border: 1px solid #ddd;
+  padding: 15px;
+  margin: 10px;
+  display: inline-block;
+  text-align: center;
+}
+
+/* SIDEBAR */
+.layout,
+.dashboard {
+  display: flex;
+}
+
+.sidebar {
+  width: 200px;
+  background: #333;
+  color: white;
+  min-height: 100vh;
+  padding: 20px;
+}
+
+.sidebar li {
+  list-style: none;
+  margin-bottom: 10px;
+}
+
+/* DUAS COLUNAS */
+.two-columns {
+  display: flex;
+  gap: 20px;
+  padding: 20px;
+}
+
+.two-columns section {
+  flex: 1;
+  background: #eee;
+  padding: 20px;
+}
+
+/* PERFIL */
+.profile {
+  width: 300px;
+  margin: 40px auto;
+  text-align: center;
+}
+
+.profile img {
+  border-radius: 50%;
+}
+
+/* GALERIA */
+.gallery {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 10px;
+  padding: 20px;
+}
+
+/* DASHBOARD */
+.cards {
+  display: flex;
+  gap: 15px;
+  padding: 20px;
+}
